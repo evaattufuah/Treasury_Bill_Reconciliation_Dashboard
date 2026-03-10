@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TXN-1001",
+    "date": "2026-03-01",
+    "status": "Success",
+    "value": 5000,
+    "category": "Payment",
+    "processingTime": 2
+  },
+  {
+    "id": "TXN-1002",
+    "date": "2026-03-01",
+    "status": "Failed",
+    "value": 200,
+    "category": "Transfer",
+    "processingTime": 3
+  },
+  {
+    "id": "TXN-1003",
+    "date": "2026-03-02",
+    "status": "Success",
+    "value": 7000,
+    "category": "Refund",
+    "processingTime": 1
+  },
+  {
+    "id": "TXN-1004",
+    "date": "2026-03-02",
+    "status": "Success",
+    "value": 3000,
+    "category": "Payment",
+    "processingTime": 2
+  },
+  {
+    "id": "TXN-1005",
+    "date": "2026-03-03",
+    "status": "Failed",
+    "value": 1000,
+    "category": "Transfer",
+    "processingTime": 4
+  }
+]
